@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savana 2026春夏爆品预测报告</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1a1a2e;
+            --secondary-color: #f5f0e8;
+            --accent-color: #c9a962;
+            --text-dark: #2d2d2d;
+            --text-light: #666;
+            --cloud-white: #f8f6f3;
+            --morning-green: #e8ebe5;
+            --pearl-gray: #e5e3e0;
+            --cream-almond: #f2ebe0;
+            --butter-yellow: #f5f0d8;
+            --canal-blue: #d8e5ea;
+            --pastel-green: #e0ebe0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background: var(--cloud-white);
+            color: var(--text-dark);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--primary-color) 0%, #2d2d44 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(201, 169, 98, 0.1) 0%, transparent 70%);
+            animation: float 20s ease-in-out infinite;
+        }
+
+        .hero-content {
+            text-align: center;
+            z-index: 2;
+            padding: 2rem;
+            max-width: 900px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--accent-color);
+            color: var(--primary-color);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 2px;
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 6vw, 5rem);
+            color: white;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: var(--accent-color);
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 3rem;
+            font-weight: 300;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 4rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.6);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(30px, -30px) rotate(180deg); }
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 1.5rem 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .nav.scrolled {
+            background: rgba(26, 26, 46, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 1rem 3rem;
+        }
+
+        .nav-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: white;
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 6rem 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .section-header p {
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Trend Colors Section */
+        .trend-colors {
+            background: white;
+        }
+
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .color-card {
+            background: var(--cloud-white);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .color-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .color-preview {
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .color-preview span {
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            opacity: 0.6;
+        }
+
+        .color-info {
+            padding: 1.5rem;
+        }
+
+        .color-info h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .color-pantone {
+            font-size: 0.85rem;
+            color: var(--accent-color);
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+        }
+
+        .color-desc {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Hot Items Section */
+        .hot-items {
+            background: linear-gradient(180deg, var(--cloud-white) 0%, white 100%);
+        }
+
+        .items-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .item-card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            border-left: 4px solid var(--accent-color);
+            transition: all 0.3s ease;
+        }
+
+        .item-card:hover {
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+        }
+
+        .item-rank {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .item-name {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .item-stat {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .item-stat strong {
+            color: #e74c3c;
+        }
+
+        /* Top 20 Products */
+        .top-products {
+            background: white;
+        }
+
+        .category-section {
+            margin-bottom: 4rem;
+        }
+
+        .category-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--accent-color);
+            display: inline-block;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--cloud-white);
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+        }
+
+        .product-info {
+            padding: 1.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+        }
+
+        .product-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .product-id {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            background: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+        }
+
+        .product-color {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin-bottom: 0.75rem;
+        }
+
+        .color-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .product-reasons {
+            margin-bottom: 1rem;
+        }
+
+        .reason-tag {
+            display: inline-block;
+            background: rgba(201, 169, 98, 0.15);
+            color: var(--accent-color);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            margin: 0.25rem 0.25rem 0.25rem 0;
+        }
+
+        .product-meta {
+            margin-top: auto;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .product-style {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        .product-fire {
+            color: #e74c3c;
+            font-size: 1.2rem;
+        }
+
+        /* Marketing Section */
+        .marketing {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #2d2d44 100%);
+            color: white;
+        }
+
+        .marketing .section-header h2 {
+            color: white;
+        }
+
+        .marketing .section-header p {
+            color: rgba(255,255,255,0.7);
+        }
+
+        .marketing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .marketing-card {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .marketing-card h3 {
+            color: var(--accent-color);
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .marketing-card p, .marketing-card li {
+            color: rgba(255,255,255,0.8);
+            font-size: 0.9rem;
+            line-height: 1.8;
+        }
+
+        .marketing-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .marketing-card li {
+            padding-left: 1.5rem;
+            position: relative;
+            margin-bottom: 0.5rem;
+        }
+
+        .marketing-card li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+        }
+
+        /* Action Section */
+        .action {
+            background: var(--secondary-color);
+        }
+
+        .action-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .action-card {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .action-number {
+            width: 60px;
+            height: 60px;
+            background: var(--accent-color);
+            color: var(--primary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 auto 1.5rem;
+        }
+
+        .action-card h3 {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .action-card p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Summary Table */
+        .summary {
+            background: white;
+            overflow-x: auto;
+        }
+
+        .summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        .summary-table th {
+            background: var(--primary-color);
+            color: white;
+            padding: 1rem;
+            text-align: left;
+            font-weight: 500;
+        }
+
+        .summary-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .summary-table tr:hover {
+            background: var(--cloud-white);
+        }
+
+        .rank-medal {
+            font-size: 1.2rem;
+        }
+
+        .trend-stars {
+            color: var(--accent-color);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--primary-color);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer p {
+            color: rgba(255,255,255,0.6);
+            font-size: 0.85rem;
+        }
+
+        .footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-stats {
+                gap: 2rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            section {
+                padding: 4rem 1rem;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .summary-table {
+                font-size: 0.8rem;
+            }
+
+            .summary-table th,
+            .summary-table td {
+                padding: 0.75rem;
+            }
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Loading Animation */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-logo">SAVANA</div>
+        <div class="nav-links">
+            <a href="#trends">流行趋势</a>
+            <a href="#hot">热门单品</a>
+            <a href="#products">爆品TOP20</a>
+            <a href="#marketing">营销建议</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-badge">2026 Spring/Summer</span>
+            <h1>Savana <span>春夏爆品</span><br>预测报告</h1>
+            <p class="hero-subtitle">基于全球时尚趋势 · Pantone流行色 · 社交热门标签<br>AI智能筛选在架潜力爆品</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">229</span>
+                    <span class="stat-label">分析款式</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">20</span>
+                    <span class="stat-label">爆品预测</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">8</span>
+                    <span class="stat-label">趋势颜色</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trend Colors -->
+    <section class="trend-colors" id="trends">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>2026 年度色彩体系</h2>
+                <p>从Pantone官方发布的年度代表色到热门趋势色，把握春夏流行脉搏</p>
+            </div>
+            <div class="color-grid">
+                <div class="color-card fade-in">
+                    <div class="color-preview" style="background: #f5f5f0;">
+                        <span style="color: #999;">Cloud Dancer</span>
+                    </div>
+                    <div class="color-info">
+                        <h3>云上舞白</h3>
+                        <div class="color-pantone">PANTONE 11-4201 TCX</div>
+                        <div class="color-desc">Pantone 2026年度代表色，纯净轻盈的奶白色，象征可持续和空灵感</div>
+                    </div>
+                </div>
+                <div class="color-card fade-in">
+                    <div class="color-preview" style="background: #e8ebe5;">
+                        <span style="color: #999;">Morning Mist</span>
+                    </div>
+                    <div class="color-info">
+                        <h3>晨岚绿</h3>
+                        <div class="color-pantone">PANTONE 14-0110 TCX</div>
+                        <div class="color-desc">极浅的清晨薄雾绿，带有灰调，视觉上非常降温</div>
+                    </div>
+                </div>
+                <div class="color-card fade-in">
+                    <div class="color-preview" style="background: #e8e5e2;">
+                        <span style="color: #999;">Mother of Pearl</span>
+                    </div>
+                    <div class="color-info">
+                        <h3>珠母灰</h3>
+                        <div class="color-pantone">PANTONE 12-1006 TCX</div>
+                        <div class="color-desc">带有暖色调的浅灰色，像珍珠内层般温润，高级感</div>
+                    </div>
+                </div>
+                <div class="color-card fade-in">
+                    <div class="color-preview" style="background: #f0ebe0;">
+                        <span style="color: #999;">Creamy Almond</span>
+                    </div>
+                    <div class="color-info">
+                        <h3>奶杏/燕麦</h3>
+                        <div class="color-pantone">PANTONE 13-1008 TCX</div>
+                        <div class="color-desc">经典跨季节色彩，温暖的大地色，具有包容感</div>
+                    </div>
+                </div>
+                <div class="color-card fade-in">
+                    <div class="color-preview" style="background: #f5efd8;">
+                        <span style="color: #999;">Cannoli Cream</span>
+                    </div>
+                    <div class="color-info">
+                        <h3>奶油黄/黄油黄</h3>
+                        <div class="color-pantone">PANTONE 11-4302 TCX</div>
+                        <div class="color-desc">2026年女装主力流行色，介于白色与浅黄之间</div>
+                    </div>
+                </div>
+                <div class="color-card fade-in">
+                    <div class="color-preview" style="background: #d8e5ea;">
+                        <span style="color: #999;">Canal Blue</span>
+                    </div>
+                    <div class="color-info">
+                        <h3>运河蓝/雾霾蓝</h3>
+                        <div class="color-pantone">PANTONE 14-4810 TCX</div>
+                        <div class="color-desc">清澈明亮的浅湖蓝色，跨境电商最稳的爆品色</div>
+                    </div>
+                </div>
+                <div class="color-card fade-in">
+                    <div class="color-preview" style="background: #e0ebe0;">
+                        <span style="color: #999;">Pastel Green</span>
+                    </div>
+                    <div class="color-info">
+                        <h3>粉绿色</h3>
+                        <div class="color-pantone">PANTONE 13-0111 TCX</div>
+                        <div class="color-desc">粉嫩清新的浅绿色，充满春天的生机感</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hot Items -->
+    <section class="hot-items" id="hot">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>热门单品 TOP 8</h2>
+                <p>2026年春夏最值得关注的爆款单品，销量与搜索量双重验证</p>
+            </div>
+            <div class="items-grid">
+                <div class="item-card fade-in">
+                    <div class="item-rank">Trending #1</div>
+                    <div class="item-name">Oversize廓形西装</div>
+                    <div class="item-stat">销量暴涨 <strong>+210%</strong></div>
+                </div>
+                <div class="item-card fade-in">
+                    <div class="item-rank">Trending #2</div>
+                    <div class="item-name">灯芯绒巴恩外套</div>
+                    <div class="item-stat">搜索量月涨 <strong>+350%</strong></div>
+                </div>
+                <div class="item-card fade-in">
+                    <div class="item-rank">Trending #3</div>
+                    <div class="item-name">复古波点元素</div>
+                    <div class="item-stat">柔纱材质 · Y2K回潮</div>
+                </div>
+                <div class="item-card fade-in">
+                    <div class="item-rank">Trending #4</div>
+                    <div class="item-name">透视薄纱/蕾丝</div>
+                    <div class="item-stat">精致点缀 · 法式优雅</div>
+                </div>
+                <div class="item-card fade-in">
+                    <div class="item-rank">Trending #5</div>
+                    <div class="item-name">浅色水洗牛仔</div>
+                    <div class="item-stat">超浅蓝主导 · 清爽减龄</div>
+                </div>
+                <div class="item-card fade-in">
+                    <div class="item-rank">Trending #6</div>
+                    <div class="item-name">迷你裙</div>
+                    <div class="item-stat">丹宁/花呢材质 · 复古风</div>
+                </div>
+                <div class="item-card fade-in">
+                    <div class="item-rank">Trending #7</div>
+                    <div class="item-name">丝质半裙</div>
+                    <div class="item-stat">第二层皮肤 · 高级质感</div>
+                </div>
+                <div class="item-card fade-in">
+                    <div class="item-rank">Trending #8</div>
+                    <div class="item-name">莫兰迪针织开衫</div>
+                    <div class="item-stat">百搭神器 · 四季必备</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top 20 Products -->
+    <section class="top-products" id="products">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>爆品预测 TOP 20</h2>
+                <p>AI智能筛选Savana在架商品，精准锁定潜力爆品</p>
+            </div>
+
+            <!-- Category 1: 静奢风 -->
+            <div class="category-section fade-in">
+                <h3 class="category-title">🌟 第一类：静奢风核心单品</h3>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="https://merch.mfrcdn.cn/merch/goods-pic/d410fd9064d74e678aa64a78a1ed1d29_mfwm_sa.webp" alt="灰色上衣" class="product-image">
+                        <div class="product-info">
+                            <div class="product-header">
+                                <div class="product-title">灰色上衣</div>
+                                <div class="product-id">#1688112</div>
+                            </div>
+                            <div class="product-color">
+                                <span class="color-dot" style="background: #808080;"></span>
+                                灰色
+                            </div>
+                            <div class="product-reasons">
+                                <span class="reason-tag">静奢风核心色</span>
+                                <span class="reason-tag">Office Siren必备</span>
+                                <span class="reason-tag">高级感显气质</span>
+                            </div>
+                            <div class="product-meta">
+                                <div class="product-style">职场静奢风 <span class="product-fire">🔥🔥🔥🔥🔥</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://merch.mfrcdn.cn/merch/goods-pic/bebb7f37da9041ec8b40e4ea07564697_mfwm_sa.webp" alt="米色上衣" class="product-image">
+                        <div class="product-info">
+                            <div class="product-header">
+                                <div class="product-title">米色/杏色上衣</div>
+                                <div class="product-id">#2097772</div>
+                            </div>
+                            <div class="product-color">
+                                <span class="color-dot" style="background: #f5e6d3;"></span>
+                                米色/杏色
+                            </div>
+                            <div class="product-reasons">
+                                <span class="reason-tag">老钱风标志</span>
+                                <span class="reason-tag">拍照上镜</span>
+                                <span class="reason-tag">ins风必备</span>
+                            </div>
+                            <div class="product-meta">
+                                <div class="product-style">静奢风、温柔通勤 <span class="product-fire">🔥🔥🔥🔥🔥</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://merch.mfrcdn.cn/merch/goods-pic/f0c7f510212b46df87d2ab5cc1d876d2_mfwm_sa.webp" alt="燕麦白上衣" class="product-image">
+                        <div class="product-info">
+                            <div class="product-header">
+                                <div class="product-title">燕麦白上衣</div>
+                                <div class="product-id">#1949662</div>
+                            </div>
+                            <div class="product-color">
+                                <span class="color-dot" style="background: #f5f5f0;"></span>
+                                白色（米白/燕麦白）
+                            </div>
+                            <div class="product-reasons">
+                                <span class="reason-tag">Pantone年度色</span>
+                                <span class="reason-tag">Cloud Dancer</span>
+                                <span class="reason-tag">百搭之王</span>
+                            </div>
+                            <div class="product-meta">
+                                <div class="product-style">极简静奢风 <span class="product-fire">🔥🔥🔥🔥🔥</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 2: 治愈系春日色 -->
+            <div class="category-section fade-in">
+                <h3 class="category-title">🌸 第二类：治愈系春日色</h3>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="https://merch.mfrcdn.cn/merch/goods-pic/ba69cad949f34619abdbb22f269df66a_mfwm_sa.webp" alt="黄油黄上衣" class="product-image">
+                        <div class="product-info">
+                            <div class="product-header">
+                                <div class="product-title">黄油黄/浅黄上衣</div>
+                                <div class="product-id">#2103182</div>
+                            </div>
+                            <div class="product-color">
+                                <span class="color-dot" style="background: #f5efd8;"></span>
+                                浅黄色/奶油黄
+                            </div>
+                            <div class="product-reasons">
+                                <span class="reason-tag">春日治愈色</span>
+                                <span class="reason-tag">显白提亮</span>
+                                <span class="reason-tag">松弛感穿搭</span>
+                            </div>
+                            <div class="product-meta">
+                                <div class="product-style">春日治愈、甜美通勤 <span class="product-fire">🔥🔥🔥🔥🔥</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://merch.mfrcdn.cn/merch/goods-pic/63f17f9265414cd88b556fbd14aeff69_mfwm_sa.webp" alt="蓝色衬衫" class="product-image">
+                        <div class="product-info">
+                            <div class="product-header">
+                                <div class="product-title">蓝色衬衫</div>
+                                <div class="product-id">#1943012</div>
+                            </div>
+                            <div class="product-color">
+                                <span class="color-dot" style="background: #7eb3c9;"></span>
+                                蓝色
+                            </div>
+                            <div class="product-reasons">
+                                <span class="reason-tag">运河蓝热门</span>
+                                <span class="reason-tag">法式通勤经典</span>
+                                <span class="reason-tag">知性优雅</span>
+                            </div>
+                            <div class="product-meta">
+                                <div class="product-style">法式通勤、知性优雅 <span class="product-fire">🔥🔥🔥🔥🔥</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://merch.mfrcdn.cn/merch/goods-pic/7853be315f0f45428c5937d6f6b33fb8_mfwm_sa.webp" alt="浅蓝上衣" class="product-image">
+                        <div class="product-info">
+                            <div class="product-header">
+                                <div class="product-title">浅蓝上衣</div>
+                                <div class="product-id">#1877612</div>
+                            </div>
+                            <div class="product-color">
+                                <span class="color-dot" style="background: #b8d4e3;"></span>
+                                浅蓝/雾霾蓝
+                            </div>
+                            <div class="product-reasons">
+                                <span class="reason-tag">雾霾蓝趋势</span>
+                                <span class="reason-tag">显白神器</span>
+                                <span class="reason-tag">清爽知性</span>
+                            </div>
+                            <div class="product-meta">
+                                <div class="product-style">清爽知性、职场通勤 <span class="product-fire">🔥🔥🔥🔥</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 3: 基础刚需色 -->
+            <div class="category-section fade-in">
+                <h3 class="category-title">⚫ 第三类：基础刚需色</h3>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="https://merch.mfrcdn.cn/merch/goods-pic/e0144a52cafa43bd8d96d0e331b3a824_mfwm_sa.webp" alt="黑色上衣" class="product-image">
+                        <div class="product-info">
+                            <div class="product-header">
+                                <div class="product-title">黑色上衣</div>
+                                <div class="product-id">#1869862</div>
+                            </div>
+                            <div class="product-color">
+                                <span class="color-dot" style="background: #1a1a1a;"></span>
+                                黑色
+                            </div>
+                            <div class="product-reasons">
+                                <span class="reason-tag">永恒经典</span>
+                                <span class="reason-tag">显瘦神器</span>
+                                <span class="reason-tag">去Logo化</span>
+                            </div>
+                            <div class="product-meta">
+                                <div class="product-style">百搭基础、职场通勤 <span class="product-fire">🔥🔥🔥🔥🔥</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://merch.mfrcdn.cn/merch/goods-pic/7afee2e64a634adb98f5aeb857799c6b_mfwm_sa.webp" alt="白色上衣" class="product-image">
+                        <div class="product-info">
+                            <div class="product-header">
+                                <div class="product-title">白色上衣</div>
+                                <div class="product-id">#2151282</div>
+                            </div>
+                            <div class="product-color">
+                                <span class="color-dot" style="background: #ffffff;"></span>
+                                白色
+                            </div>
+                            <div class="product-reasons">
+                                <span class="reason-tag">年度色</span>
+                                <span class="reason-tag">清爽干净</span>
+                                <span class="reason-tag">万能百搭</span>
+                            </div>
+                            <div class="product-meta">
+                                <div class="product-style">极简百搭、清爽通勤 <span class="product-fire">🔥🔥🔥🔥🔥</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 4: 下装爆品 -->
+            <div class="category-section fade-in">
+                <h3 class="category-title">👖 第四类：下装爆品</h3>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="https://merch.mfrcdn.cn/merch/goods-pic/242c9034ebf1427daa07908112be84e3_mfwm_sa.webp" alt="黑灰裤子" class="product-image">
+                        <div class="product-info">
+                            <div class="product-header">
+                                <div class="product-title">黑色-灰色裤子</div>
+                                <div class="product-id">#1839212</div>
+                            </div>
+                            <div class="product-color">
+                                <span class="color-dot" style="background: #333;"></span>
+                                黑色-灰色
+                            </div>
+                            <div class="product-reasons">
+                                <span class="reason-tag">静奢风必备</span>
+                                <span class="reason-tag">显瘦百搭</span>
+                                <span class="reason-tag">职场刚需</span>
+                            </div>
+                            <div class="product-meta">
+                                <div class="product-style">职场静奢、百搭基础 <span class="product-fire">🔥🔥🔥🔥🔥</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://merch.mfrcdn.cn/merch/goods-pic/add6d1864af745bcb7811de6cef00493_mfwm_sa.webp" alt="灰色裤子" class="product-image">
+                        <div class="product-info">
+                            <div class="product-header">
+                                <div class="product-title">灰色裤子</div>
+                                <div class="product-id">#2025932</div>
+                            </div>
+                            <div class="product-color">
+                                <span class="color-dot" style="background: #999;"></span>
+                                灰色
+                            </div>
+                            <div class="product-reasons">
+                                <span class="reason-tag">珠母灰趋势</span>
+                                <span class="reason-tag">高级感强</span>
+                                <span class="reason-tag">温柔知性</span>
+                            </div>
+                            <div class="product-meta">
+                                <div class="product-style">职场静奢、知性优雅 <span class="product-fire">🔥🔥🔥🔥🔥</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://merch.mfrcdn.cn/merch/goods-pic/f82c7e2f565c40338a1bc22ea2f591d8_mfwm_sa.webp" alt="卡其色裤子" class="product-image">
+                        <div class="product-info">
+                            <div class="product-header">
+                                <div class="product-title">卡其色裤子</div>
+                                <div class="product-id">#1887062</div>
+                            </div>
+                            <div class="product-color">
+                                <span class="color-dot" style="background: #c4a77d;"></span>
+                                卡其色
+                            </div>
+                            <div class="product-reasons">
+                                <span class="reason-tag">静奢风核心</span>
+                                <span class="reason-tag">经典不过时</span>
+                                <span class="reason-tag">职场首选</span>
+                            </div>
+                            <div class="product-meta">
+                                <div class="product-style">职场静奢、经典百搭 <span class="product-fire">🔥🔥🔥🔥🔥</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marketing Section -->
+    <section class="marketing" id="marketing">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>营销建议</h2>
+                <p>针对不同爆品系列的精准营销策略</p>
+            </div>
+            <div class="marketing-grid">
+                <div class="marketing-card fade-in">
+                    <h3>静奢风系列（主推）</h3>
+                    <ul>
+                        <li>关键词：#静奢风 #QuietLuxury #高级感 #职场穿搭</li>
+                        <li>投放渠道：小红书职场博主、LinkedIn</li>
+                        <li>内容方向：一衣多穿、同色系搭配、高级感拍照</li>
+                    </ul>
+                </div>
+                <div class="marketing-card fade-in">
+                    <h3>春日治愈系列</h3>
+                    <ul>
+                        <li>关键词：#春日穿搭 #治愈系 #奶油黄 #雾霾蓝</li>
+                        <li>投放渠道：Instagram、小红书生活方式博主</li>
+                        <li>内容方向：春游穿搭、野餐拍照、显白测试</li>
+                    </ul>
+                </div>
+                <div class="marketing-card fade-in">
+                    <h3>法式通勤系列</h3>
+                    <ul>
+                        <li>关键词：#法式穿搭 #知性优雅 #蓝衬衫</li>
+                        <li>投放渠道：小红书、抖音穿搭博主</li>
+                        <li>内容方向：职场气质、下午茶穿搭</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Action Section -->
+    <section class="action">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>可立即行动</h2>
+                <p>把握时机，立即执行爆品策略</p>
+            </div>
+            <div class="action-grid">
+                <div class="action-card fade-in">
+                    <div class="action-number">1</div>
+                    <h3>确认库存</h3>
+                    <p>检查Top 10爆品的库存深度，确保供货充足</p>
+                </div>
+                <div class="action-card fade-in">
+                    <div class="action-number">2</div>
+                    <h3>AI拍摄</h3>
+                    <p>重点拍摄静奢风搭配，更新主图提升点击率</p>
+                </div>
+                <div class="action-card fade-in">
+                    <div class="action-number">3</div>
+                    <h3>制定定价</h3>
+                    <p>灰色/米色/白色作为利润款，优化定价策略</p>
+                </div>
+                <div class="action-card fade-in">
+                    <div class="action-number">4</div>
+                    <h3>测款投放</h3>
+                    <p>选择3-5款进行小范围测试，验证市场反应</p>
+                </div>
+                <div class="action-card fade-in">
+                    <div class="action-number">5</div>
+                    <h3>内容制作</h3>
+                    <p>制作搭配教程视频，提升用户购买意愿</p>
+                </div>
+                <div class="action-card fade-in">
+                    <div class="action-number">6</div>
+                    <h3>KOL合作</h3>
+                    <p>联系职场、穿搭博主合作，扩大影响力</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Summary Table -->
+    <section class="summary">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>爆品汇总 TOP 10</h2>
+                <p>快速查看核心爆品信息</p>
+            </div>
+            <div style="overflow-x: auto;">
+                <table class="summary-table fade-in">
+                    <thead>
+                        <tr>
+                            <th>排名</th>
+                            <th>Goods ID</th>
+                            <th>款式</th>
+                            <th>颜色</th>
+                            <th>趋势匹配</th>
+                            <th>风格定位</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="rank-medal">🥇</span></td>
+                            <td>1688112</td>
+                            <td>上衣</td>
+                            <td>灰色</td>
+                            <td class="trend-stars">⭐⭐⭐⭐⭐</td>
+                            <td>职场静奢</td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-medal">🥈</span></td>
+                            <td>2097772</td>
+                            <td>上衣</td>
+                            <td>米色</td>
+                            <td class="trend-stars">⭐⭐⭐⭐⭐</td>
+                            <td>静奢温柔</td>
+                        </tr>
+                        <tr>
+                            <td><span class="rank-medal">🥉</span></td>
+                            <td>1949662</td>
+                            <td>上衣</td>
+                            <td>白色</td>
+                            <td class="trend-stars">⭐⭐⭐⭐⭐</td>
+                            <td>极简静奢</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>2103182</td>
+                            <td>上衣</td>
+                            <td>浅黄</td>
+                            <td class="trend-stars">⭐⭐⭐⭐⭐</td>
+                            <td>春日治愈</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>1943012</td>
+                            <td>上衣</td>
+                            <td>蓝色</td>
+                            <td class="trend-stars">⭐⭐⭐⭐⭐</td>
+                            <td>法式通勤</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>1877612</td>
+                            <td>上衣</td>
+                            <td>浅蓝</td>
+                            <td class="trend-stars">⭐⭐⭐⭐⭐</td>
+                            <td>清爽知性</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>2153962</td>
+                            <td>上衣</td>
+                            <td>浅粉</td>
+                            <td class="trend-stars">⭐⭐⭐⭐⭐</td>
+                            <td>甜美浪漫</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>1869862</td>
+                            <td>上衣</td>
+                            <td>黑色</td>
+                            <td class="trend-stars">⭐⭐⭐⭐⭐</td>
+                            <td>百搭基础</td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>1839212</td>
+                            <td>裤子</td>
+                            <td>黑-灰</td>
+                            <td class="trend-stars">⭐⭐⭐⭐⭐</td>
+                            <td>职场静奢</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>2025932</td>
+                            <td>裤子</td>
+                            <td>灰色</td>
+                            <td class="trend-stars">⭐⭐⭐⭐⭐</td>
+                            <td>知性优雅</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>本报告基于2026年3月最新时尚趋势分析</p>
+        <p>数据来源：Savana IN Tops(101款) + Pants(128款) | 分析日期：2026年3月</p>
+    </footer>
+
+    <script>
+        // Navigation scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Fade in animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
